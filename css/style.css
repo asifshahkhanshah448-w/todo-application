@@ -12,6 +12,11 @@ body {
     padding: 20px;
 }
 
+header {
+    text-align: center;
+    margin: 20px auto;
+}
+
 h1 {
     color: #2563eb;
 }
@@ -21,7 +26,7 @@ h2 {
 }
 
 /* Main Container */
-.container {
+main {
     max-width: 900px;
     margin: 30px auto;
     background: white;
@@ -31,6 +36,15 @@ h2 {
 }
 
 /* Form Styling */
+form div {
+    margin-bottom: 12px;
+}
+
+label {
+    display: inline-block;
+    margin: 5px;
+}
+
 input, select, button {
     padding: 10px;
     margin: 5px;
@@ -50,6 +64,10 @@ button:hover {
 }
 
 /* Task List */
+ul {
+    padding-left: 20px;
+}
+
 li {
     margin: 12px 0;
     padding: 12px;
@@ -57,21 +75,29 @@ li {
     border-radius: 6px;
 }
 
+li span {
+    display: inline-block;
+    margin: 5px;
+}
+
 /* Priority Colors */
 .priority-high {
     color: #dc2626;
+    font-weight: bold;
 }
 
 .priority-medium {
     color: #d97706;
+    font-weight: bold;
 }
 
 .priority-low {
     color: #16a34a;
+    font-weight: bold;
 }
 
 /* Completed Tasks */
-.completed {
+input[type="checkbox"]:checked + label {
     text-decoration: line-through;
     color: #888;
 }
@@ -83,18 +109,13 @@ footer {
     color: #64748b;
 }
 
-
-
-
-
-
 /* Responsive Design */
 @media screen and (max-width: 768px) {
     body {
         padding: 10px;
     }
 
-    .container {
+    main {
         padding: 15px;
         margin: 10px auto;
     }
@@ -103,6 +124,11 @@ footer {
         display: flex;
         flex-direction: column;
         align-items: stretch;
+    }
+
+    form div {
+        display: flex;
+        flex-direction: column;
     }
 
     input, select, button {
